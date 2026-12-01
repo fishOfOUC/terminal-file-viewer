@@ -1,0 +1,29 @@
+{
+  "name": "terminal-file-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A standalone terminal viewer for images, PDFs, Office documents, Markdown, code, and data.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fishOfOUC/terminal-file-viewer.git"
+  },
+  "engines": {
+    "bun": ">=1.4.3"
+  },
+  "scripts": {
+    "view": "bun src/view.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opentui/core": "0.6.8",
+    "mupdf": "1.28.1",
+    "omggif": "1.0.10",
+    "web-tree-sitter": "0.25.10"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.4",
+    "typescript": "5.9.3"
+  }
+}
